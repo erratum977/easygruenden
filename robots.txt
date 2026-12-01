@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://easygruenden.de/sitemap.xml
